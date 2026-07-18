@@ -1,6 +1,6 @@
 ## Thanks for stopping by 👋
 
-I am a Senior Software Engineer specialising in production machine learning, recommender systems, learning to rank, and reliable low-latency model serving.
+Senior Software Engineer specialising in production machine learning, recommender systems, learning to rank, and reliable low-latency model serving.
 
 ## ML System Lifecycle
 
